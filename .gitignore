@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+spotify_frontend/node_modules/
+spotify_backend/node_modules/
+spotify_frontend/src/assets.zip
+
+
+# ignore local audio so it won't be pushed
+spotify_frontend/public/songs/
+spotify_frontend/public/thumbnails/
+
+.DS_Store
+Thumbs.db
